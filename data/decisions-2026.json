@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated_at": "2026-12-11T09:56:28+01:00",
+  "updated_at": "2026-12-12T09:56:30+01:00",
   "decisions": {
     "13Y_1/2026": {
       "publication_date": "2026-08-21",
@@ -9231,6 +9231,24 @@
       ],
       "legal_area_code": "I12"
     },
+    "1C_430/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I9",
+      "legal_area": "Ökologisches Gleichgewicht",
+      "entscheid": "abgeschrieben",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Scherrer Reber",
+          "full_name": "Karin Scherrer Reber",
+          "party": "FDP",
+          "role": "einzelrichter"
+        }
+      ]
+    },
     "1C_432/2025": {
       "publication_date": "2026-08-11",
       "legal_area": "Strassenbau und Strassenverkehr",
@@ -13147,6 +13165,36 @@
       ],
       "legal_area_code": "I12"
     },
+    "1C_58/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I12",
+      "legal_area": "Raumplanung und öffentliches Baurecht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Müller",
+          "full_name": "Thomas Müller",
+          "party": "SVP",
+          "role": "praesident"
+        },
+        {
+          "name": "Kneubühler",
+          "full_name": "Lorenz Kneubühler",
+          "party": "SP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Merz",
+          "full_name": "Laurent Merz",
+          "party": "Grüne",
+          "role": "mitglied"
+        }
+      ]
+    },
     "1C_580/2024": {
       "publication_date": "2026-07-09",
       "legal_area": "Raumplanung und öffentliches Baurecht",
@@ -14803,6 +14851,24 @@
       ],
       "legal_area_code": "I1"
     },
+    "1C_647/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I172",
+      "legal_area": "Strafprozess",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Müller",
+          "full_name": "Thomas Müller",
+          "party": "SVP",
+          "role": "einzelrichter"
+        }
+      ]
+    },
     "1C_648/2025": {
       "publication_date": "2026-01-20",
       "legal_area": "Strassenbau und Strassenverkehr",
@@ -14942,6 +15008,24 @@
         }
       ],
       "legal_area_code": "I172"
+    },
+    "1C_652/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I6",
+      "legal_area": "Rechtshilfe und Auslieferung",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Müller",
+          "full_name": "Thomas Müller",
+          "party": "SVP",
+          "role": "einzelrichter"
+        }
+      ]
     },
     "1C_653/2024": {
       "publication_date": "2026-11-04",
@@ -22955,6 +23039,24 @@
       ],
       "legal_area_code": "I15"
     },
+    "2C_27/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I6",
+      "legal_area": "Rechtshilfe und Auslieferung",
+      "entscheid": "abgeschrieben",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Hänni",
+          "full_name": "Julia Hänni",
+          "party": "Die Mitte",
+          "role": "einzelrichter"
+        }
+      ]
+    },
     "2C_270/2024": {
       "publication_date": "2026-07-22",
       "legal_area": "Grundrecht",
@@ -26782,6 +26884,24 @@
         }
       ],
       "legal_area_code": "I2"
+    },
+    "2C_425/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I6",
+      "legal_area": "Rechtshilfe und Auslieferung",
+      "entscheid": "abgeschrieben",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Hänni",
+          "full_name": "Julia Hänni",
+          "party": "Die Mitte",
+          "role": "einzelrichter"
+        }
+      ]
     },
     "2C_426/2023": {
       "publication_date": "2026-02-18",
@@ -38586,6 +38706,42 @@
       ],
       "legal_area_code": "I202"
     },
+    "4A_134/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": false,
+      "legal_area_code": "I176",
+      "legal_area": "Schiedsgerichtsbarkeit",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 4,
+      "judges": [
+        {
+          "name": "Hurni",
+          "full_name": "Christoph Hurni",
+          "party": "GLP",
+          "role": "praesident"
+        },
+        {
+          "name": "Kiss",
+          "full_name": "Christina Kiss",
+          "party": "FDP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Denys",
+          "full_name": "Christian Denys",
+          "party": "Grüne",
+          "role": "mitglied"
+        },
+        {
+          "name": "Rüedi",
+          "full_name": "Yves Rüedi",
+          "party": "SVP",
+          "role": "mitglied"
+        }
+      ]
+    },
     "4A_135/2026": {
       "publication_date": "2026-05-27",
       "legal_area": "Zivilprozess",
@@ -39827,6 +39983,36 @@
       ],
       "legal_area_code": "I202"
     },
+    "4A_182/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I18",
+      "legal_area": "Schuldbetreibungs- und Konkursrecht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Kiss",
+          "full_name": "Christina Kiss",
+          "party": "FDP",
+          "role": "praesident"
+        },
+        {
+          "name": "Denys",
+          "full_name": "Christian Denys",
+          "party": "Grüne",
+          "role": "mitglied"
+        },
+        {
+          "name": "Rüedi",
+          "full_name": "Yves Rüedi",
+          "party": "SVP",
+          "role": "mitglied"
+        }
+      ]
+    },
     "4A_184/2026": {
       "publication_date": "2026-08-26",
       "legal_area": "Schuldbetreibungs- und Konkursrecht",
@@ -39913,6 +40099,30 @@
         }
       ],
       "legal_area_code": "I202"
+    },
+    "4A_188/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": false,
+      "legal_area_code": "I201",
+      "legal_area": "Obligationenrecht (allgemein)",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 2,
+      "judges": [
+        {
+          "name": "Kiss",
+          "full_name": "Christina Kiss",
+          "party": "FDP",
+          "role": "praesident"
+        },
+        {
+          "name": "Denys",
+          "full_name": "Christian Denys",
+          "party": "Grüne",
+          "role": "mitglied"
+        }
+      ]
     },
     "4A_189/2025": {
       "publication_date": "2026-02-06",
@@ -41178,6 +41388,30 @@
         }
       ],
       "legal_area_code": "I202"
+    },
+    "4A_236/2026": {
+      "publication_date": "2026-12-09",
+      "richter_vollstaendig": false,
+      "legal_area_code": "I202",
+      "legal_area": "Vertragsrecht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 2,
+      "judges": [
+        {
+          "name": "Hurni",
+          "full_name": "Christoph Hurni",
+          "party": "GLP",
+          "role": "praesident"
+        },
+        {
+          "name": "Denys",
+          "full_name": "Christian Denys",
+          "party": "Grüne",
+          "role": "mitglied"
+        }
+      ]
     },
     "4A_239/2026": {
       "publication_date": "2026-09-22",
@@ -42934,6 +43168,42 @@
         }
       ],
       "legal_area_code": "I202"
+    },
+    "4A_304/2025": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": false,
+      "legal_area_code": "I171",
+      "legal_area": "Zivilprozess",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 4,
+      "judges": [
+        {
+          "name": "Hurni",
+          "full_name": "Christoph Hurni",
+          "party": "GLP",
+          "role": "praesident"
+        },
+        {
+          "name": "Kiss",
+          "full_name": "Christina Kiss",
+          "party": "FDP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Denys",
+          "full_name": "Christian Denys",
+          "party": "Grüne",
+          "role": "mitglied"
+        },
+        {
+          "name": "Rüedi",
+          "full_name": "Yves Rüedi",
+          "party": "SVP",
+          "role": "mitglied"
+        }
+      ]
     },
     "4A_304/2026": {
       "publication_date": "2026-11-25",
@@ -46091,6 +46361,30 @@
       ],
       "legal_area_code": "I202"
     },
+    "4A_444/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": false,
+      "legal_area_code": "I202",
+      "legal_area": "Vertragsrecht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 2,
+      "judges": [
+        {
+          "name": "Hurni",
+          "full_name": "Christoph Hurni",
+          "party": "GLP",
+          "role": "praesident"
+        },
+        {
+          "name": "Rüedi",
+          "full_name": "Yves Rüedi",
+          "party": "SVP",
+          "role": "mitglied"
+        }
+      ]
+    },
     "4A_447/2025": {
       "publication_date": "2026-04-14",
       "legal_area": "Vertragsrecht",
@@ -46119,6 +46413,30 @@
         }
       ],
       "legal_area_code": "I202"
+    },
+    "4A_448/2025": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": false,
+      "legal_area_code": "I202",
+      "legal_area": "Vertragsrecht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 2,
+      "judges": [
+        {
+          "name": "Hurni",
+          "full_name": "Christoph Hurni",
+          "party": "GLP",
+          "role": "praesident"
+        },
+        {
+          "name": "Denys",
+          "full_name": "Christian Denys",
+          "party": "Grüne",
+          "role": "mitglied"
+        }
+      ]
     },
     "4A_45/2026": {
       "publication_date": "2026-09-07",
@@ -51897,6 +52215,42 @@
         }
       ],
       "legal_area_code": "I202"
+    },
+    "4A_82/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": false,
+      "legal_area_code": "I202",
+      "legal_area": "Vertragsrecht",
+      "entscheid": "teilweise gutgeheissen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 4,
+      "judges": [
+        {
+          "name": "Hurni",
+          "full_name": "Christoph Hurni",
+          "party": "GLP",
+          "role": "praesident"
+        },
+        {
+          "name": "Kiss",
+          "full_name": "Christina Kiss",
+          "party": "FDP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Denys",
+          "full_name": "Christian Denys",
+          "party": "Grüne",
+          "role": "mitglied"
+        },
+        {
+          "name": "Rüedi",
+          "full_name": "Yves Rüedi",
+          "party": "SVP",
+          "role": "mitglied"
+        }
+      ]
     },
     "4A_83/2025": {
       "publication_date": "2026-03-20",
@@ -63428,6 +63782,36 @@
         }
       ],
       "legal_area_code": "I193"
+    },
+    "5A_235/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I193",
+      "legal_area": "Familienrecht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Bovey",
+          "full_name": "Grégory Bovey",
+          "party": "FDP",
+          "role": "praesident"
+        },
+        {
+          "name": "Josi",
+          "full_name": "Christian Josi",
+          "party": "SVP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Brunner",
+          "full_name": "Arthur Brunner",
+          "party": "SVP",
+          "role": "mitglied"
+        }
+      ]
     },
     "5A_236/2026": {
       "publication_date": "2026-07-20",
@@ -79927,6 +80311,36 @@
       ],
       "legal_area_code": "I18"
     },
+    "5A_945/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I18",
+      "legal_area": "Schuldbetreibungs- und Konkursrecht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Bovey",
+          "full_name": "Grégory Bovey",
+          "party": "FDP",
+          "role": "praesident"
+        },
+        {
+          "name": "De Rossa",
+          "full_name": "Federica De Rossa",
+          "party": "SP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Josi",
+          "full_name": "Christian Josi",
+          "party": "SVP",
+          "role": "mitglied"
+        }
+      ]
+    },
     "5A_947/2025": {
       "publication_date": "2026-05-15",
       "legal_area": "Familienrecht",
@@ -81107,6 +81521,36 @@
         }
       ],
       "legal_area_code": "I194"
+    },
+    "5A_997/2025": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I193",
+      "legal_area": "Familienrecht",
+      "entscheid": "gutgeheissen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Bovey",
+          "full_name": "Grégory Bovey",
+          "party": "FDP",
+          "role": "praesident"
+        },
+        {
+          "name": "Josi",
+          "full_name": "Christian Josi",
+          "party": "SVP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Brunner",
+          "full_name": "Arthur Brunner",
+          "party": "SVP",
+          "role": "mitglied"
+        }
+      ]
     },
     "5A_998/2025": {
       "publication_date": "2026-04-02",
@@ -97689,6 +98133,36 @@
       ],
       "legal_area_code": "I222"
     },
+    "6B_632/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Strafrecht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Muschietti",
+          "full_name": "Giuseppe Muschietti",
+          "party": "FDP",
+          "role": "praesident"
+        },
+        {
+          "name": "von Felten",
+          "full_name": "Rolf von Felten",
+          "party": "Die Mitte",
+          "role": "mitglied"
+        },
+        {
+          "name": "Wohlhauser",
+          "full_name": "Sandra Wohlhauser",
+          "party": "SP",
+          "role": "mitglied"
+        }
+      ]
+    },
     "6B_633/2024": {
       "publication_date": "2026-06-19",
       "legal_area": "Straftaten",
@@ -112261,6 +112735,24 @@
       ],
       "legal_area_code": "I172"
     },
+    "7B_1165/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I172",
+      "legal_area": "Strafprozess",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Koch",
+          "full_name": "Sonja Koch",
+          "party": "SVP",
+          "role": "einzelrichter"
+        }
+      ]
+    },
     "7B_1166/2025": {
       "publication_date": "2026-03-31",
       "legal_area": "Strafprozess",
@@ -112434,6 +112926,24 @@
         }
       ],
       "legal_area_code": "I172"
+    },
+    "7B_1170/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I172",
+      "legal_area": "Strafprozess",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Koch",
+          "full_name": "Sonja Koch",
+          "party": "SVP",
+          "role": "einzelrichter"
+        }
+      ]
     },
     "7B_1171/2025, 7B_1172/2025, 7B_1174/2025, 7B_1175/2025, 7B_1176/2025, 7B_1177/2025, 7B_1178/2025": {
       "publication_date": "2026-01-22",
@@ -113544,6 +114054,36 @@
         }
       ],
       "legal_area_code": "I172"
+    },
+    "7B_1225/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I172",
+      "legal_area": "Strafprozess",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "van de Graaf",
+          "full_name": "Beatrice van de Graaf",
+          "party": "SVP",
+          "role": "praesident"
+        },
+        {
+          "name": "Koch",
+          "full_name": "Sonja Koch",
+          "party": "SVP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Hofmann",
+          "full_name": "Yann-Eric Hofmann",
+          "party": "Die Mitte",
+          "role": "mitglied"
+        }
+      ]
     },
     "7B_1226/2025": {
       "publication_date": "2026-02-05",
@@ -117681,6 +118221,24 @@
       ],
       "legal_area_code": "I172"
     },
+    "7B_1366/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I172",
+      "legal_area": "Strafprozess",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Koch",
+          "full_name": "Sonja Koch",
+          "party": "SVP",
+          "role": "einzelrichter"
+        }
+      ]
+    },
     "7B_1368/2025": {
       "publication_date": "2026-04-07",
       "legal_area": "Strafprozess",
@@ -119651,6 +120209,24 @@
         }
       ],
       "legal_area_code": "I224"
+    },
+    "7B_1439/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I172",
+      "legal_area": "Strafprozess",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Koch",
+          "full_name": "Sonja Koch",
+          "party": "SVP",
+          "role": "einzelrichter"
+        }
+      ]
     },
     "7B_144/2026": {
       "publication_date": "2026-04-07",
@@ -128571,6 +129147,36 @@
       ],
       "legal_area_code": "I172"
     },
+    "7B_526/2024": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I172",
+      "legal_area": "Strafprozess",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "van de Graaf",
+          "full_name": "Beatrice van de Graaf",
+          "party": "SVP",
+          "role": "praesident"
+        },
+        {
+          "name": "Koch",
+          "full_name": "Sonja Koch",
+          "party": "SVP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Hofmann",
+          "full_name": "Yann-Eric Hofmann",
+          "party": "Die Mitte",
+          "role": "mitglied"
+        }
+      ]
+    },
     "7B_526/2026": {
       "publication_date": "2026-06-23",
       "legal_area": "Strafprozess",
@@ -129997,6 +130603,36 @@
         }
       ],
       "legal_area_code": "I172"
+    },
+    "7B_601/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I174",
+      "legal_area": "Zuständigkeitsfragen / verfassungsmässiger Richter",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "van de Graaf",
+          "full_name": "Beatrice van de Graaf",
+          "party": "SVP",
+          "role": "praesident"
+        },
+        {
+          "name": "Koch",
+          "full_name": "Sonja Koch",
+          "party": "SVP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Hofmann",
+          "full_name": "Yann-Eric Hofmann",
+          "party": "Die Mitte",
+          "role": "mitglied"
+        }
+      ]
     },
     "7B_602/2026": {
       "publication_date": "2026-08-21",
@@ -133772,6 +134408,36 @@
         }
       ],
       "legal_area_code": "I172"
+    },
+    "7B_768/2025": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I222",
+      "legal_area": "Straftaten",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Abrecht",
+          "full_name": "Bernard Abrecht",
+          "party": "SP",
+          "role": "praesident"
+        },
+        {
+          "name": "Koch",
+          "full_name": "Sonja Koch",
+          "party": "SVP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Kölz",
+          "full_name": "Christian Kölz",
+          "party": "Grüne",
+          "role": "mitglied"
+        }
+      ]
     },
     "7B_769/2026": {
       "publication_date": "2026-08-06",
@@ -140012,6 +140678,36 @@
       ],
       "legal_area_code": "I172"
     },
+    "7F_51/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I172",
+      "legal_area": "Strafprozess",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Abrecht",
+          "full_name": "Bernard Abrecht",
+          "party": "SP",
+          "role": "praesident"
+        },
+        {
+          "name": "Koch",
+          "full_name": "Sonja Koch",
+          "party": "SVP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Hofmann",
+          "full_name": "Yann-Eric Hofmann",
+          "party": "Die Mitte",
+          "role": "mitglied"
+        }
+      ]
+    },
     "7F_52/2026": {
       "publication_date": "2026-10-28",
       "legal_area_code": "I174",
@@ -140438,6 +141134,48 @@
         {
           "name": "Koch",
           "full_name": "Sonja Koch",
+          "party": "SVP",
+          "role": "mitglied"
+        }
+      ]
+    },
+    "7F_68/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I222",
+      "legal_area": "Straftaten",
+      "entscheid": "teilweise gutgeheissen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 5,
+      "judges": [
+        {
+          "name": "Bovey",
+          "full_name": "Grégory Bovey",
+          "party": "FDP",
+          "role": "praesident"
+        },
+        {
+          "name": "Hartmann",
+          "full_name": "Stephan Hartmann",
+          "party": "Grüne",
+          "role": "mitglied"
+        },
+        {
+          "name": "De Rossa",
+          "full_name": "Federica De Rossa",
+          "party": "SP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Brunner",
+          "full_name": "Arthur Brunner",
+          "party": "SVP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Courbat",
+          "full_name": "Céline Courbat",
           "party": "SVP",
           "role": "mitglied"
         }
@@ -144962,6 +145700,36 @@
         }
       ],
       "legal_area_code": "I15"
+    },
+    "8C_250/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I31",
+      "legal_area": "Invalidenversicherung",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Viscione",
+          "full_name": "Daniela Viscione",
+          "party": "SVP",
+          "role": "praesident"
+        },
+        {
+          "name": "Heine",
+          "full_name": "Alexia Heine",
+          "party": "SVP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Métral",
+          "full_name": "Jean Métral",
+          "party": "Grüne",
+          "role": "mitglied"
+        }
+      ]
     },
     "8C_251/2026": {
       "publication_date": "2026-10-19",
@@ -158763,6 +159531,24 @@
         }
       ]
     },
+    "8C_763/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I32",
+      "legal_area": "Ergänzungsleistungen",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Viscione",
+          "full_name": "Daniela Viscione",
+          "party": "SVP",
+          "role": "einzelrichter"
+        }
+      ]
+    },
     "8C_77/2026": {
       "publication_date": "2026-11-13",
       "legal_area_code": "I35",
@@ -168170,6 +168956,36 @@
       ],
       "legal_area_code": "I11"
     },
+    "9C_460/2025": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I34",
+      "legal_area": "Krankenversicherung",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Parrino",
+          "full_name": "Francesco Parrino",
+          "party": "SP",
+          "role": "praesident"
+        },
+        {
+          "name": "Beusch",
+          "full_name": "Michael Beusch",
+          "party": "SP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Bollinger",
+          "full_name": "Susanne Bollinger",
+          "party": "SVP",
+          "role": "mitglied"
+        }
+      ]
+    },
     "9C_460/2026": {
       "publication_date": "2026-11-03",
       "legal_area_code": "I33",
@@ -173920,6 +174736,24 @@
       "richter_vollstaendig": true,
       "legal_area_code": "I11",
       "legal_area": "Öffentliche Finanzen & Abgaberecht",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Moser-Szeless",
+          "full_name": "Margit Moser-Szeless",
+          "party": "SVP",
+          "role": "einzelrichter"
+        }
+      ]
+    },
+    "9C_766/2026": {
+      "publication_date": "2026-12-11",
+      "richter_vollstaendig": true,
+      "legal_area_code": "I34",
+      "legal_area": "Krankenversicherung",
       "entscheid": "nicht eingetreten",
       "beschwerdefuehrer": null,
       "beschwerdegegner": null,
