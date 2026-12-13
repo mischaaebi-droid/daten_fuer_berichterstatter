@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated_at": "2026-12-12T09:56:30+01:00",
+  "updated_at": "2026-12-13T07:57:23+01:00",
   "decisions": {
     "13Y_1/2026": {
       "publication_date": "2026-08-21",
@@ -98136,8 +98136,8 @@
     "6B_632/2026": {
       "publication_date": "2026-12-11",
       "richter_vollstaendig": true,
-      "legal_area_code": null,
-      "legal_area": "Strafrecht",
+      "legal_area_code": "I221",
+      "legal_area": "Strafrecht (allgemein)",
       "entscheid": "abgewiesen",
       "beschwerdefuehrer": "privat",
       "beschwerdegegner": "staat",
