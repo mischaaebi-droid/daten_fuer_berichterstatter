@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated_at": "2026-12-22T00:50:40+01:00",
+  "updated_at": "2026-12-22T23:05:35+01:00",
   "decisions": {
     "13Y_1/2026": {
       "publication_date": "2026-08-21",
@@ -2068,6 +2068,36 @@
         }
       ],
       "legal_area_code": "I6"
+    },
+    "1C_168/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Müller",
+          "full_name": "Thomas Müller",
+          "party": "SVP",
+          "role": "praesident"
+        },
+        {
+          "name": "Chaix",
+          "full_name": "François Chaix",
+          "party": "FDP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Kneubühler",
+          "full_name": "Lorenz Kneubühler",
+          "party": "SP",
+          "role": "mitglied"
+        }
+      ]
     },
     "1C_17/2025": {
       "publication_date": "2026-03-12",
@@ -10594,6 +10624,48 @@
       ],
       "legal_area_code": "I12"
     },
+    "1C_477/2025": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "gutgeheissen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 5,
+      "judges": [
+        {
+          "name": "Müller",
+          "full_name": "Thomas Müller",
+          "party": "SVP",
+          "role": "praesident"
+        },
+        {
+          "name": "Chaix",
+          "full_name": "François Chaix",
+          "party": "FDP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Kneubühler",
+          "full_name": "Lorenz Kneubühler",
+          "party": "SP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Merz",
+          "full_name": "Laurent Merz",
+          "party": "Grüne",
+          "role": "mitglied"
+        },
+        {
+          "name": "Scherrer Reber",
+          "full_name": "Karin Scherrer Reber",
+          "party": "FDP",
+          "role": "mitglied"
+        }
+      ]
+    },
     "1C_480/2025": {
       "publication_date": "2026-03-17",
       "legal_area": "Rechtshilfe und Auslieferung",
@@ -11740,6 +11812,36 @@
         }
       ],
       "legal_area_code": "I12"
+    },
+    "1C_517/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Müller",
+          "full_name": "Thomas Müller",
+          "party": "SVP",
+          "role": "praesident"
+        },
+        {
+          "name": "Kneubühler",
+          "full_name": "Lorenz Kneubühler",
+          "party": "SP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Scherrer Reber",
+          "full_name": "Karin Scherrer Reber",
+          "party": "FDP",
+          "role": "mitglied"
+        }
+      ]
     },
     "1C_518/2025": {
       "publication_date": "2026-09-10",
@@ -15904,6 +16006,36 @@
       ],
       "legal_area_code": "I12"
     },
+    "1C_694/2025": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Müller",
+          "full_name": "Thomas Müller",
+          "party": "SVP",
+          "role": "praesident"
+        },
+        {
+          "name": "Chaix",
+          "full_name": "François Chaix",
+          "party": "FDP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Kneubühler",
+          "full_name": "Lorenz Kneubühler",
+          "party": "SP",
+          "role": "mitglied"
+        }
+      ]
+    },
     "1C_695/2025": {
       "publication_date": "2026-08-21",
       "legal_area": "Grundrecht",
@@ -19435,6 +19567,48 @@
         }
       ],
       "legal_area_code": "I2"
+    },
+    "2C_117/2025": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 5,
+      "judges": [
+        {
+          "name": "Aubry Girardin",
+          "full_name": "Florence Aubry Girardin",
+          "party": "Grüne",
+          "role": "praesident"
+        },
+        {
+          "name": "Donzallaz",
+          "full_name": "Yves Donzallaz",
+          "party": "parteilos (ex SVP)",
+          "role": "mitglied"
+        },
+        {
+          "name": "Hänni",
+          "full_name": "Julia Hänni",
+          "party": "Die Mitte",
+          "role": "mitglied"
+        },
+        {
+          "name": "Ryter",
+          "full_name": "Marianne Ryter",
+          "party": "SP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Kradolfer",
+          "full_name": "Matthias Kradolfer",
+          "party": "FDP",
+          "role": "mitglied"
+        }
+      ]
     },
     "2C_117/2026": {
       "publication_date": "2026-09-22",
@@ -24153,6 +24327,30 @@
       ],
       "legal_area_code": "I2"
     },
+    "2C_294/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": false,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "abgeschrieben",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 2,
+      "judges": [
+        {
+          "name": "Kradolfer",
+          "full_name": "Matthias Kradolfer",
+          "party": "FDP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Berger",
+          "full_name": "Markus Berger",
+          "party": "SP",
+          "role": "mitglied"
+        }
+      ]
+    },
     "2C_296/2026": {
       "publication_date": "2026-09-01",
       "legal_area": "Grundrecht",
@@ -24984,6 +25182,48 @@
         }
       ],
       "legal_area_code": "I1"
+    },
+    "2C_33/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 5,
+      "judges": [
+        {
+          "name": "Aubry Girardin",
+          "full_name": "Florence Aubry Girardin",
+          "party": "Grüne",
+          "role": "praesident"
+        },
+        {
+          "name": "Donzallaz",
+          "full_name": "Yves Donzallaz",
+          "party": "parteilos (ex SVP)",
+          "role": "mitglied"
+        },
+        {
+          "name": "Hänni",
+          "full_name": "Julia Hänni",
+          "party": "Die Mitte",
+          "role": "mitglied"
+        },
+        {
+          "name": "Ryter",
+          "full_name": "Marianne Ryter",
+          "party": "SP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Kradolfer",
+          "full_name": "Matthias Kradolfer",
+          "party": "FDP",
+          "role": "mitglied"
+        }
+      ]
     },
     "2C_332/2025": {
       "publication_date": "2026-05-28",
@@ -25898,6 +26138,36 @@
         }
       ],
       "legal_area_code": "I2"
+    },
+    "2C_368/2025": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Hänni",
+          "full_name": "Julia Hänni",
+          "party": "Die Mitte",
+          "role": "praesident"
+        },
+        {
+          "name": "Ryter",
+          "full_name": "Marianne Ryter",
+          "party": "SP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Kradolfer",
+          "full_name": "Matthias Kradolfer",
+          "party": "FDP",
+          "role": "mitglied"
+        }
+      ]
     },
     "2C_368/2026": {
       "publication_date": "2026-07-16",
@@ -35313,6 +35583,36 @@
       ],
       "legal_area_code": "I7"
     },
+    "2C_728/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Hänni",
+          "full_name": "Julia Hänni",
+          "party": "Die Mitte",
+          "role": "praesident"
+        },
+        {
+          "name": "Ryter",
+          "full_name": "Marianne Ryter",
+          "party": "SP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Kradolfer",
+          "full_name": "Matthias Kradolfer",
+          "party": "FDP",
+          "role": "mitglied"
+        }
+      ]
+    },
     "2C_729/2025": {
       "publication_date": "2026-09-08",
       "legal_area": "Unterrichtswesen und Berufsausbildung",
@@ -37316,6 +37616,24 @@
           "name": "Kradolfer",
           "full_name": "Matthias Kradolfer",
           "party": "FDP",
+          "role": "einzelrichter"
+        }
+      ]
+    },
+    "2D_33/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Hänni",
+          "full_name": "Julia Hänni",
+          "party": "Die Mitte",
           "role": "einzelrichter"
         }
       ]
@@ -56080,6 +56398,24 @@
         }
       ]
     },
+    "4D_223/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Zivilrecht",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Hurni",
+          "full_name": "Christoph Hurni",
+          "party": "GLP",
+          "role": "einzelrichter"
+        }
+      ]
+    },
     "4D_225/2025": {
       "publication_date": "2026-01-19",
       "legal_area": "Obligationenrecht (allgemein)",
@@ -63449,6 +63785,24 @@
         }
       ],
       "legal_area_code": "I18"
+    },
+    "5A_1254/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Zivilrecht",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Bovey",
+          "full_name": "Grégory Bovey",
+          "party": "FDP",
+          "role": "einzelrichter"
+        }
+      ]
     },
     "5A_126/2026": {
       "publication_date": "2026-02-23",
@@ -95999,6 +96353,48 @@
       ],
       "legal_area_code": "I222"
     },
+    "6B_391/2025": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Strafrecht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 5,
+      "judges": [
+        {
+          "name": "Muschietti",
+          "full_name": "Giuseppe Muschietti",
+          "party": "FDP",
+          "role": "praesident"
+        },
+        {
+          "name": "von Felten",
+          "full_name": "Rolf von Felten",
+          "party": "Die Mitte",
+          "role": "mitglied"
+        },
+        {
+          "name": "Wohlhauser",
+          "full_name": "Sandra Wohlhauser",
+          "party": "SP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Guidon",
+          "full_name": "Patrick Guidon",
+          "party": "SVP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Segura",
+          "full_name": "Serge Segura",
+          "party": "FDP",
+          "role": "mitglied"
+        }
+      ]
+    },
     "6B_392/2026": {
       "publication_date": "2026-07-17",
       "legal_area": "Strafprozess",
@@ -113445,6 +113841,24 @@
         }
       ]
     },
+    "7B_1057/2026, 7B_1058/2026, 7B_1059/2026, 7B_1070/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Strafrecht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Koch",
+          "full_name": "Sonja Koch",
+          "party": "SVP",
+          "role": "einzelrichter"
+        }
+      ]
+    },
     "7B_1059/2025": {
       "publication_date": "2026-01-05",
       "legal_area": "Strafprozess",
@@ -114538,6 +114952,36 @@
         }
       ],
       "legal_area_code": "I174"
+    },
+    "7B_1096/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Strafrecht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "van de Graaf",
+          "full_name": "Beatrice van de Graaf",
+          "party": "SVP",
+          "role": "praesident"
+        },
+        {
+          "name": "Kölz",
+          "full_name": "Christian Kölz",
+          "party": "Grüne",
+          "role": "mitglied"
+        },
+        {
+          "name": "Hofmann",
+          "full_name": "Yann-Eric Hofmann",
+          "party": "Die Mitte",
+          "role": "mitglied"
+        }
+      ]
     },
     "7B_1097/2026": {
       "publication_date": "2026-10-07",
@@ -116175,6 +116619,24 @@
         }
       ],
       "legal_area_code": "I172"
+    },
+    "7B_1160/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Strafrecht",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Koch",
+          "full_name": "Sonja Koch",
+          "party": "SVP",
+          "role": "einzelrichter"
+        }
+      ]
     },
     "7B_1161/2026": {
       "publication_date": "2026-12-07",
@@ -124134,6 +124596,24 @@
       ],
       "legal_area_code": "I224"
     },
+    "7B_1438/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Strafrecht",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Koch",
+          "full_name": "Sonja Koch",
+          "party": "SVP",
+          "role": "einzelrichter"
+        }
+      ]
+    },
     "7B_1439/2026": {
       "publication_date": "2026-12-11",
       "richter_vollstaendig": true,
@@ -124490,6 +124970,24 @@
         }
       ],
       "legal_area_code": "I172"
+    },
+    "7B_1514/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Strafrecht",
+      "entscheid": "abgeschrieben",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Abrecht",
+          "full_name": "Bernard Abrecht",
+          "party": "SP",
+          "role": "einzelrichter"
+        }
+      ]
     },
     "7B_152/2026": {
       "publication_date": "2026-04-17",
@@ -142481,6 +142979,48 @@
       ],
       "legal_area_code": "I172"
     },
+    "7B_930/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Strafrecht",
+      "entscheid": "teilweise gutgeheissen",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 5,
+      "judges": [
+        {
+          "name": "Abrecht",
+          "full_name": "Bernard Abrecht",
+          "party": "SP",
+          "role": "praesident"
+        },
+        {
+          "name": "van de Graaf",
+          "full_name": "Beatrice van de Graaf",
+          "party": "SVP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Koch",
+          "full_name": "Sonja Koch",
+          "party": "SVP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Kölz",
+          "full_name": "Christian Kölz",
+          "party": "Grüne",
+          "role": "mitglied"
+        },
+        {
+          "name": "Hofmann",
+          "full_name": "Yann-Eric Hofmann",
+          "party": "Die Mitte",
+          "role": "mitglied"
+        }
+      ]
+    },
     "7B_931/2025": {
       "publication_date": "2026-01-16",
       "legal_area": "Strafprozess",
@@ -142899,6 +143439,24 @@
       ],
       "legal_area_code": "I172"
     },
+    "7B_947/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Strafrecht",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Abrecht",
+          "full_name": "Bernard Abrecht",
+          "party": "SP",
+          "role": "einzelrichter"
+        }
+      ]
+    },
     "7B_948/2025": {
       "publication_date": "2026-05-06",
       "legal_area": "Strafprozess",
@@ -143260,6 +143818,36 @@
         }
       ],
       "legal_area_code": "I172"
+    },
+    "7B_971/2025, 7B_1151/2025": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Strafrecht",
+      "entscheid": "teilweise gutgeheissen",
+      "beschwerdefuehrer": "privat",
+      "beschwerdegegner": "staat",
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Abrecht",
+          "full_name": "Bernard Abrecht",
+          "party": "SP",
+          "role": "praesident"
+        },
+        {
+          "name": "van de Graaf",
+          "full_name": "Beatrice van de Graaf",
+          "party": "SVP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Koch",
+          "full_name": "Sonja Koch",
+          "party": "SVP",
+          "role": "mitglied"
+        }
+      ]
     },
     "7B_971/2026": {
       "publication_date": "2026-10-22",
@@ -152675,6 +153263,36 @@
       ],
       "legal_area_code": "I35"
     },
+    "8C_322/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Viscione",
+          "full_name": "Daniela Viscione",
+          "party": "SVP",
+          "role": "praesident"
+        },
+        {
+          "name": "Métral",
+          "full_name": "Jean Métral",
+          "party": "Grüne",
+          "role": "mitglied"
+        },
+        {
+          "name": "Thurnherr Keller",
+          "full_name": "Daniela Thurnherr Keller",
+          "party": "GLP",
+          "role": "mitglied"
+        }
+      ]
+    },
     "8C_323/2026": {
       "publication_date": "2026-07-22",
       "legal_area": "Gesundheitswesen & soziale Sicherheit",
@@ -155531,6 +156149,36 @@
         }
       ],
       "legal_area_code": "I35"
+    },
+    "8C_426/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "gutgeheissen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Viscione",
+          "full_name": "Daniela Viscione",
+          "party": "SVP",
+          "role": "praesident"
+        },
+        {
+          "name": "Maillard",
+          "full_name": "Marcel Maillard",
+          "party": "Die Mitte",
+          "role": "mitglied"
+        },
+        {
+          "name": "Heine",
+          "full_name": "Alexia Heine",
+          "party": "SVP",
+          "role": "mitglied"
+        }
+      ]
     },
     "8C_427/2026": {
       "publication_date": "2026-07-20",
@@ -159623,6 +160271,24 @@
         }
       ],
       "legal_area_code": "I35"
+    },
+    "8C_584/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Thurnherr Keller",
+          "full_name": "Daniela Thurnherr Keller",
+          "party": "GLP",
+          "role": "einzelrichter"
+        }
+      ]
     },
     "8C_585/2025": {
       "publication_date": "2026-05-08",
@@ -164455,6 +165121,24 @@
       "richter_vollstaendig": true,
       "legal_area_code": "I39",
       "legal_area": "Arbeitslosenversicherung",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Viscione",
+          "full_name": "Daniela Viscione",
+          "party": "SVP",
+          "role": "einzelrichter"
+        }
+      ]
+    },
+    "8C_774/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
       "entscheid": "nicht eingetreten",
       "beschwerdefuehrer": null,
       "beschwerdegegner": null,
@@ -174589,6 +175273,36 @@
         }
       ]
     },
+    "9C_484/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "gutgeheissen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Moser-Szeless",
+          "full_name": "Margit Moser-Szeless",
+          "party": "SVP",
+          "role": "praesident"
+        },
+        {
+          "name": "Stadelmann",
+          "full_name": "Thomas Stadelmann",
+          "party": "Die Mitte",
+          "role": "mitglied"
+        },
+        {
+          "name": "Parrino",
+          "full_name": "Francesco Parrino",
+          "party": "SP",
+          "role": "mitglied"
+        }
+      ]
+    },
     "9C_487/2026": {
       "publication_date": "2026-11-13",
       "legal_area_code": "I31",
@@ -175185,6 +175899,36 @@
         }
       ],
       "legal_area_code": "I11"
+    },
+    "9C_508/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Parrino",
+          "full_name": "Francesco Parrino",
+          "party": "SP",
+          "role": "praesident"
+        },
+        {
+          "name": "Beusch",
+          "full_name": "Michael Beusch",
+          "party": "SP",
+          "role": "mitglied"
+        },
+        {
+          "name": "Bollinger",
+          "full_name": "Susanne Bollinger",
+          "party": "SVP",
+          "role": "mitglied"
+        }
+      ]
     },
     "9C_509/2024": {
       "publication_date": "2026-01-21",
@@ -177804,6 +178548,36 @@
         }
       ]
     },
+    "9C_636/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "abgewiesen",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 3,
+      "judges": [
+        {
+          "name": "Moser-Szeless",
+          "full_name": "Margit Moser-Szeless",
+          "party": "SVP",
+          "role": "praesident"
+        },
+        {
+          "name": "Stadelmann",
+          "full_name": "Thomas Stadelmann",
+          "party": "Die Mitte",
+          "role": "mitglied"
+        },
+        {
+          "name": "Parrino",
+          "full_name": "Francesco Parrino",
+          "party": "SP",
+          "role": "mitglied"
+        }
+      ]
+    },
     "9C_637/2025": {
       "publication_date": "2026-01-22",
       "legal_area": "Invalidenversicherung",
@@ -180236,6 +181010,24 @@
         }
       ],
       "legal_area_code": "I31"
+    },
+    "9C_798/2026": {
+      "publication_date": "2026-12-22",
+      "richter_vollstaendig": true,
+      "legal_area_code": null,
+      "legal_area": "Öffentliches Recht",
+      "entscheid": "nicht eingetreten",
+      "beschwerdefuehrer": null,
+      "beschwerdegegner": null,
+      "judge_count": 1,
+      "judges": [
+        {
+          "name": "Moser-Szeless",
+          "full_name": "Margit Moser-Szeless",
+          "party": "SVP",
+          "role": "einzelrichter"
+        }
+      ]
     },
     "9C_8/2026": {
       "publication_date": "2026-06-09",
